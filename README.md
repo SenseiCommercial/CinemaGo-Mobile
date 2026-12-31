@@ -60,7 +60,7 @@ Cinema Go is proprietary software distributed under restrictions established by 
 
 The application's source code is not publicly accessible. Copying, modifying, publishing, redistributing, or using the software for commercial purposes requires explicit authorization from the rights holder, except where otherwise permitted by applicable law.
 
-## 🚀 Project Updates
+## 🚀 Project Updates 1.0
 
 Keep an eye on this repository for announcements regarding new builds, maintenance releases, feature enhancements, and other project developments.
 
